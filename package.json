@@ -1,0 +1,19 @@
+{
+  "name": "callbacks_json",
+  "version": "1.0.0",
+  "description": "Aplicación de consola para gestionar una biblioteca de libros simulando lectura y escritura JSON mediante callbacks.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js --demo",
+    "test": "node --test"
+  },
+  "keywords": [
+    "javascript",
+    "callbacks",
+    "json",
+    "biblioteca",
+    "nodejs"
+  ],
+  "license": "ISC"
+}
